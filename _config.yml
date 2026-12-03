@@ -2,8 +2,8 @@
 title:
 email:
 description: > # this means to ignore newlines until "baseurl:"
-baseurl: "https://abrielle-flick.github.io/body_image_project/benefits" # the subpath of your site, e.g. /blog/
-url: "https://abrielle-flick.github.io/body_image_project/" # the base hostname & protocol for your site
+baseurl: "/body_image_project/" # the subpath of your site, e.g. /blog/
+url: "https://abrielle-flick.github.io" # the base hostname & protocol for your site
 
 twitter_username:
 github_username:
